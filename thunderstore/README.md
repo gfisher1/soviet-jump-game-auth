@@ -61,4 +61,5 @@ any server — for online play, install **SJG Server Connect** on top of it.
 
 ## License
 
-MIT. Reverse-engineered for interoperability and preservation, using a legally purchased copy. No game assets included.
+MIT. Reverse-engineered for interoperability and preservation, using a legally
+purchased copy. No game assets included.
