@@ -1,0 +1,10 @@
+{
+  "name": "SJG_AuthBypass",
+  "version_number": "2.0.0",
+  "website_url": "https://github.com/gfisher1/soviet-jump-game-auth",
+  "description": "Revives Soviet Jump Game: bypasses the dead auth so the game reaches the menu and plays offline. Fixes the character lock and the closing-wall bug.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2100",
+    "gfisher-SJG_API-1.0.0"
+  ]
+}
